@@ -1,0 +1,24 @@
+# Excel and PDF files (avoid pushing large binaries/sensitive data to git)
+*.xlsx
+*.xlsm
+*.xls
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.venv/
+frontend/.env
+frontend/dist/
+frontend/node_modules/
+
+# Local workbook clones and generated backups are not part of the demo source.
+**/BACKUP_OTOMATIS/
+* - TEST.xlsm
+
+# Keep the internship report documents local; they are not part of this app repo.
+/Laporan Kp/
